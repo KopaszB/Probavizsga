@@ -1,0 +1,197 @@
+﻿<Window x:Class="probavizsgaWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:probavizsgaWPF"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800"
+        WindowStartupLocation="CenterScreen">
+    <TabControl>
+        <TabItem Header="Telefonok">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="auto"/>
+                    <ColumnDefinition Width="auto"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="auto"/>
+                    <RowDefinition Height="auto"/>
+                    <RowDefinition Height="auto"/>
+                    <RowDefinition Height="auto"/>
+                    <RowDefinition Height="auto"/>
+                    <RowDefinition Height="auto"/>
+                    <RowDefinition Height="auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <ComboBox Grid.Row="0"
+                      Grid.Column="0"
+                      Grid.ColumnSpan="3"
+                      Name="cb_modellek"
+                          Margin="5"
+                          SelectionChanged="Cb_modellek_SelectionChanged"/>
+                <TextBlock Grid.Row="1"
+                           Grid.Column="0"
+                           Text="Márka:"
+                           Margin="5"
+                           VerticalAlignment="Center"/>
+
+                <TextBlock Grid.Row="2"
+                           Grid.Column="0"
+                           Text="Modell:"
+                           Margin="5"
+                           VerticalAlignment="Center"/>
+
+                <TextBlock Grid.Row="3"
+                           Grid.Column="0"
+                           Text="Ár:"
+                           Margin="5"
+                           VerticalAlignment="Center"/>
+
+                <TextBlock Grid.Row="3"
+                           Grid.Column="1"
+                           Text="Új:"
+                           Margin="5"
+                           VerticalAlignment="Center"/>
+
+                <TextBlock Grid.Row="4"
+                           Grid.Column="1"
+                           Text="Használt:"
+                           Margin="5"
+                           VerticalAlignment="Center"/>
+
+                <TextBlock Grid.Row="5"
+                           Grid.Column="0"
+                           Text="Telefon típusa:"
+                           Margin="5"
+                           VerticalAlignment="Center"/>
+
+                <TextBlock Grid.Row="6"
+                           Grid.Column="0"
+                           Text="Kijelző mérete:"
+                           Margin="5"
+                           VerticalAlignment="Center"/>
+
+                <TextBlock Grid.Row="7"
+                           Grid.Column="0"
+                           Text="Telefon leírása:"
+                           Margin="5"/>
+
+                <TextBlock Grid.Row="1"
+                           Grid.Column="1"
+                           Grid.ColumnSpan="2"
+                           Background="LightBlue"
+                           Name="tbl_marka"
+                           Text="szöveg"
+                           VerticalAlignment="Center"
+                           Padding="5"
+                           Margin="5"/>
+
+                <TextBlock Grid.Row="2"
+                           Grid.Column="1"
+                           Grid.ColumnSpan="2"
+                           Background="LightBlue"
+                           Name="tbl_modell"
+                           Text="szöveg"
+                           VerticalAlignment="Center"
+                           Padding="5"
+                           Margin="5"/>
+
+                <TextBlock Grid.Row="3"
+                           Grid.Column="2"
+                           Background="LightBlue"
+                           Name="tbl_ujAr"
+                           Text="szöveg"
+                           VerticalAlignment="Center"
+                           Padding="5"
+                           Margin="5"/>
+
+                <TextBlock Grid.Row="4"
+                           Grid.Column="2"
+                           Grid.ColumnSpan="2"
+                           Background="LightBlue"
+                           Name="tbl_hasznaltAr"
+                           Text="szöveg"
+                           VerticalAlignment="Center"
+                           Padding="5"
+                           Margin="5"/>
+
+                <TextBlock Grid.Row="5"
+                           Grid.Column="1"
+                           Grid.ColumnSpan="2"
+                           Background="LightBlue"
+                           Name="tbl_tipus"
+                           Text="szöveg"
+                           VerticalAlignment="Center"
+                           Padding="5"
+                           Margin="5"/>
+                
+                <TextBlock Grid.Row="6"
+                           Grid.Column="1"
+                           Grid.ColumnSpan="2"
+                           Background="LightBlue"
+                           Name="tbl_kijelzo"
+                           Text="szöveg"
+                           VerticalAlignment="Center"
+                           Padding="5"
+                           Margin="5"/>
+
+                <TextBlock Grid.Row="7"
+                           Grid.Column="1"
+                           Grid.ColumnSpan="2"
+                           Background="LightBlue"
+                           Name="tbl_leiras"
+                           Text="szöveg"
+                           Padding="5"
+                           Margin="5"
+                           TextWrapping="Wrap"/>
+            </Grid>
+            
+        </TabItem>
+        <TabItem Header="Kereső ár alapján">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="auto"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="auto"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="auto"/>
+                    <RowDefinition Height="auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <TextBlock Text="Minimum (új) ár:"
+                           Grid.Column="0"
+                           Grid.Row="0"
+                           Margin="5"/>
+                <TextBlock Text="Maximum (új) ár:"
+                           Grid.Column="2"
+                           Grid.Row="0"
+                           Margin="5"/>
+                <TextBox Name="tbx_minAr"
+                         Grid.Column="1"
+                         Grid.Row="0"
+                         Margin="5"/>
+                <TextBox Name="tbx_maxAr"
+                         Grid.Column="3"
+                         Grid.Row="0"
+                         Margin="5"/>
+                <Button Name="btn_kereses"
+                        Grid.Column="0"
+                        Grid.Row="1"
+                        Grid.ColumnSpan="4"
+                        Content="Keresés"
+                        Margin="5"
+                        Click="Btn_kereses_Click"/>
+                <ListBox Name="lb_talalat"
+                         Grid.Row="2"
+                         Grid.Column="0"
+                         Grid.ColumnSpan="4"
+                         Margin="5"/>
+
+            </Grid>
+        </TabItem>
+    </TabControl>
+</Window>

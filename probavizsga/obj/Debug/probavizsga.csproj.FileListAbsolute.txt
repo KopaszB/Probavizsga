@@ -1,0 +1,9 @@
+C:\Users\Kopasz.Bela\source\repos\probavizsga\probavizsga\bin\Debug\probavizsga.exe.config
+C:\Users\Kopasz.Bela\source\repos\probavizsga\probavizsga\bin\Debug\probavizsga.exe
+C:\Users\Kopasz.Bela\source\repos\probavizsga\probavizsga\bin\Debug\probavizsga.pdb
+C:\Users\Kopasz.Bela\source\repos\probavizsga\probavizsga\bin\Debug\NetworkHelper.dll
+C:\Users\Kopasz.Bela\source\repos\probavizsga\probavizsga\obj\Debug\probavizsga.csprojAssemblyReference.cache
+C:\Users\Kopasz.Bela\source\repos\probavizsga\probavizsga\obj\Debug\probavizsga.csproj.CoreCompileInputs.cache
+C:\Users\Kopasz.Bela\source\repos\probavizsga\probavizsga\obj\Debug\probavizsga.csproj.CopyComplete
+C:\Users\Kopasz.Bela\source\repos\probavizsga\probavizsga\obj\Debug\probavizsga.exe
+C:\Users\Kopasz.Bela\source\repos\probavizsga\probavizsga\obj\Debug\probavizsga.pdb
